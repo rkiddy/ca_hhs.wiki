@@ -31,5 +31,5 @@ mysql> select ds_pk, file_name, sheet_name from sources where ds_pk = 304 order 
 ```
 This is possible because each "NULL" is different than any other "NULL". Yes, really.
 
-If I change these "NULL" values to '__NULL__' then the constraint will complain when there is a duplicate.
+If I change these "NULL" values to be surrounded by double-underbars, then the constraint will complain when there is a duplicate.
 
